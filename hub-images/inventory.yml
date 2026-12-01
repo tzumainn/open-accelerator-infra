@@ -20,3 +20,7 @@ all:
       hosts:
         compliant-dev-infra:
           ansible_connection: local
+    se-prod-hub:
+      hosts:
+        se-prod-hub:
+          ansible_connection: local
